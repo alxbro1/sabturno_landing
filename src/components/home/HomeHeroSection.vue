@@ -158,7 +158,7 @@ onBeforeUnmount(() => {
 
       <!-- Centralized Content Frame -->
       <div
-        class="relative z-10 mx-auto flex h-full w-full max-w-7xl flex-col justify-between px-4 pb-4 pt-24 sm:px-6 sm:pb-6 sm:pt-24 lg:px-8"
+        class="relative z-10 mx-auto flex h-full w-full max-w-7xl flex-col justify-between px-4 pb-4 pt-20 sm:px-6 sm:pb-6 sm:pt-24 lg:px-8"
       >
         <!-- Top Status Bar: Badge & Scene indicator -->
         <div class="flex items-center justify-between gap-2 pb-2 sm:pb-0">
@@ -318,7 +318,7 @@ onBeforeUnmount(() => {
               </div>
 
               <!-- Right Column: Glowing Live Booking Mockup Card -->
-              <div class="lg:col-span-5">
+              <div class="hidden lg:block lg:col-span-5">
                 <div
                   class="rounded-card border border-brand-neon/45 bg-[linear-gradient(180deg,rgba(7,14,10,0.94),rgba(12,24,16,0.9))] p-3.5 shadow-[0_0_50px_rgba(0,240,104,0.22)] backdrop-blur-xl transition-all duration-300 hover:border-brand-neon/60 sm:p-5"
                 >
@@ -362,9 +362,9 @@ onBeforeUnmount(() => {
           </div>
         </div>
 
-        <!-- Bottom Bar: Metric Highlights (Visible in Scene 2 or static) -->
+        <!-- Bottom Bar: Metric Highlights (Visible in Scene 2 or static on desktop/tablet) -->
         <div
-          class="transition-opacity duration-300"
+          class="hidden sm:block transition-opacity duration-300"
           :class="isStaticFallback ? 'relative mt-8' : 'w-full'"
           :style="metricsOpacityStyle"
         >

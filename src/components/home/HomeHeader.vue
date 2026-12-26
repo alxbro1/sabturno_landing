@@ -43,19 +43,18 @@ function handleOpenAppClick(location: string): void {
         </nav>
 
         <div class="hidden shrink-0 items-center gap-3 lg:flex">
-          <button
-            type="button"
+          <a
+            href="https://appweb.sabturno.com/booking"
             class="rounded-full border border-brand-neon/20 bg-brand-card px-5 py-2 text-sm font-semibold text-brand-ink transition hover:-translate-y-0.5 hover:border-brand-neon focus-visible:ring-2 focus-visible:ring-brand-neon/50 focus-visible:outline-none"
-            @click="emit('open-pre-register', 'header')"
           >
-            Probar Sabturno
-          </button>
+            Sacar Turno
+          </a>
           <a
             href="https://appweb.sabturno.com/"
             class="rounded-full bg-brand-neon px-5 py-2 text-sm font-semibold text-brand-night transition hover:-translate-y-0.5 hover:bg-brand-neon-hover focus-visible:ring-2 focus-visible:ring-brand-neon/50 focus-visible:outline-none"
             @click="handleOpenAppClick('header')"
           >
-            Probar App Web
+            Ingresar
           </a>
         </div>
 
@@ -112,19 +111,19 @@ function handleOpenAppClick(location: string): void {
           </RouterLink>
         </div>
         <div class="mt-4 grid gap-3 sm:grid-cols-2">
-          <button
-            type="button"
-            class="rounded-full border border-brand-neon/20 bg-brand-muted px-5 py-3 text-sm font-semibold text-brand-ink transition hover:-translate-y-0.5 hover:border-brand-neon focus-visible:ring-2 focus-visible:ring-brand-neon/50 focus-visible:outline-none"
-            @click="emit('open-pre-register', 'header_mobile')"
+          <a
+            href="https://appweb.sabturno.com/booking"
+            class="rounded-full border border-brand-neon/20 bg-brand-muted px-5 py-3 text-center text-sm font-semibold text-brand-ink transition hover:-translate-y-0.5 hover:border-brand-neon focus-visible:ring-2 focus-visible:ring-brand-neon/50 focus-visible:outline-none"
+            @click="emit('close-mobile-menu')"
           >
-            Probar Sabturno
-          </button>
+            Sacar Turno
+          </a>
           <a
             href="https://appweb.sabturno.com/"
             class="rounded-full bg-brand-neon px-5 py-3 text-center text-sm font-semibold text-brand-night transition hover:-translate-y-0.5 hover:bg-brand-neon-hover focus-visible:ring-2 focus-visible:ring-brand-neon/50 focus-visible:outline-none"
             @click="handleOpenAppClick('header_mobile'); emit('close-mobile-menu')"
           >
-            Probar App Web
+            Ingresar
           </a>
         </div>
       </div>
